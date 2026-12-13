@@ -103,6 +103,11 @@ X_train_encoded = categorical_encoder.fit_transform(
     X_train[categorical_features]
 )
 
+X_test_encoded = categorical_encoder.transform(
+    X_test[categorical_features]
+)
+
+print("Encoded testing shape:",X_test_encoded)
 print("Encoded training shape:" ,X_train_encoded.shape)
 # Complete this
 
